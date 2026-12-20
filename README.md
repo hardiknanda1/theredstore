@@ -13,6 +13,8 @@ npm run lint
 
 Set `NEXT_PUBLIC_SITE_URL` in production so social-image URLs resolve to the real domain.
 
+**Analytics.** [Vercel Web Analytics](https://vercel.com/docs/analytics) is wired into the root layout (`<Analytics />` from `@vercel/analytics/next`). It sends nothing locally; on Vercel, turn on *Analytics* for the project in the dashboard (Project → Analytics → Enable) and redeploy, and page views start appearing.
+
 ## Structure
 
 | Path | What it holds |
